@@ -49,7 +49,7 @@ resource "aws_instance" "app" {
       <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width,initial-scale=1" />
-        <title>VampireNightXX - Vaska HTML Simple Test File.</title>
+        <title>BRPainemilla - Vaska HTML Simple Test File.</title>
         <style>
           :root{ --bg-color: #000000; --header-color: #FF00FF; --text-color: #FFFFFF; }
           html, body { height: 100%; margin: 0; padding: 0; background: var(--bg-color); color: var(--text-color); font-family: Arial, sans-serif; }
@@ -66,8 +66,8 @@ resource "aws_instance" "app" {
           <header><h1>Felicitaciones!</h1></header>
           <main><p>Si ves o lees este mensaje, significa que tu servidor web esta funcionando de forma correcta.</p></main>
           <footer>
-            <span class="line">Archivo HTML de prueba creado por VampireNightXX.</span>
-            <span class="line"><a href="https://github.com/vampirenightxx" target="_blank">https://github.com/vampirenightxx</a></span>
+            <span class="line">Archivo HTML de prueba creado por BRPainemilla.</span>
+            <span class="line"><a href="https://github.com/bapp86" target="_blank">https://github.com/bapp86"</a></span>
           </footer>
         </div>
       </body>

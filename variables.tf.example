@@ -1,13 +1,13 @@
 variable "ssh_key_name" {
   description = "Nombre identificador para registrar el par de llaves en AWS"
   type        = string
-  default     = "VampireNightXX-key"
+  default     = "BRPainemilla-key"
 }
 
 variable "ssh_key_filename" {
   description = "Ruta y nombre del archivo fisico .pem de la clave privada local"
   type        = string
-  default     = "VampireNightXX-key.pem"
+  default     = "BRPainemilla-key.pem"
 }
 
 variable "tls_key_bits" {
@@ -19,7 +19,7 @@ variable "tls_key_bits" {
 variable "ec2_instance_name" {
   description = "Nombre asignado como Tag identificador de la instancia de computo"
   type        = string
-  default     = "VampireNightXX-ec2"
+  default     = "BRPainemilla-ec2"
 }
 
 variable "ec2_instance_type" {
