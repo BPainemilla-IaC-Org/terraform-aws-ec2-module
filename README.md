@@ -1,14 +1,10 @@
-## Módulo EC2: `terraform-aws-ec2-module`
-Ubicación del archivo: Raíz del repositorio del módulo EC2.
-
-```markdown
 # 💻 AWS Compute Module (EC2)
 
 Este módulo encapsula el ciclo de vida y aprovisionamiento de instancias de cómputo elástico de Amazon EC2, automatizando la
 inyección de llaves SSH criptográficas y el arranque de servicios web básicos.
 
 ## 🗺️ Diagrama de Componente de Cómputo
-
+```
                [ Llave Privada Local (.pem) ]
                             │ (Autenticación SSH)
                             ▼
@@ -20,8 +16,8 @@ inyección de llaves SSH criptográficas y el arranque de servicios web básicos
 │  └────────────────────┘      │ (Instala Apache Web)   │  │
 │                              └────────────────────────┘  │
 └──────────────────────────────────────────────────────────┘
-
-🚀 Características del Módulo
+```
+## 🚀 Características del Módulo
 Generación Dinámica de Llaves: Utiliza el proveedor de llaves TLS nativo de Terraform para crear un par de claves asimétricas
 RSA de alta entropía.
 
@@ -35,7 +31,8 @@ Aprovisionamiento Automático: Utiliza la directriz user_data para inyectar scri
 instalando y activando servicios como el servidor web Apache de forma nativa.
 
 
-🛠️ Variables de Entrada (Inputs)
+## 🛠️ Variables de Entrada (Inputs)
+```
 ┌─────────────────────────────────────────────────────────────────────────────────────────────────────┐
 |  Nombre            |          Descripción                          |     Tipo     |    Defecto      |
 |─────────────────────────────────────────────────────────────────────────────────────────────────────|
@@ -47,8 +44,9 @@ instalando y activando servicios como el servidor web Apache de forma nativa.
 |─────────────────────────────────────────────────────────────────────────────────────────────────────|
 |  ssh_key_name      | Nombre para registrar la llave pública en AWS |    string    |     N/A         |
 └─────────────────────────────────────────────────────────────────────────────────────────────────────┘
-
-📤 Variables de Salida (Outputs)
+```
+## 📤 Variables de Salida (Outputs)
+```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
 |  Nombre              |                 Descripción                                     |
 |────────────────────────────────────────────────────────────────────────────────────────|
@@ -56,3 +54,4 @@ instalando y activando servicios como el servidor web Apache de forma nativa.
 |────────────────────────────────────────────────────────────────────────────────────────|
 |  instance_ip         | Dirección IP pública asignada dinámicamente al host.            |
 └────────────────────────────────────────────────────────────────────────────────────────┘
+```
